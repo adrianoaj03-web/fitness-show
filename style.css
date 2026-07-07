@@ -1,0 +1,300 @@
+body {
+    background-color: black;
+    color: rgb(101, 240, 9);
+} h1{color: yellow;
+    font-size: 120PX;
+    display: flex;
+    justify-content: center;
+}
+h2 {
+    margin-bottom: 10PX;
+}
+p {
+    margin-left: auto;
+}
+ button {
+    background-color: rgb(245, 241, 14); /* sua cor vermelha */
+    border-radius: 20px; /* Arredonda as bordas */
+    border: 2px solid green; /* Borda branca de 2 pixels */
+    color: black; /* Cor do texto */
+    padding: 10px; /* Espaçamento interno vertical e horizontal */
+    margin: auto;
+    font-size: 14px; /* Tamanho do texto */
+    
+}
+
+nav {
+    display: flex;
+    justify-content:center; 
+    margin-bottom:30px;
+    
+}
+
+nav a{
+    text-decoration: none; 
+    margin: 25px;
+    font-size: 14px; /* Tamanho do texto */
+    color: rgb(0, 255, 42);
+    padding: 15px 20px;
+    display: inline-block;
+    border: 2px solid yellow;
+    border-radius: 20px;
+    margin-right: 50px;
+}
+
+nav a:hover {
+    background-color: rgb(28, 226, 1);
+    color: white;
+    
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+
+}
+ nav ul li ul {
+    display: none;
+    position: absolute;
+    
+    
+ }
+
+ nav ul li:hover ul {
+    display: block;
+    position: relative;
+ } 
+
+ nav ul li ul li a:hover {
+
+    background-color: aliceblue;
+    color: green;
+    display: block;
+}
+
+nav ul li ul:hover {
+    display: block;
+}
+
+.submenu a{
+    color: yellow;
+    border: none;
+    padding: 3px;
+
+
+
+}
+
+.banner{
+    height: 600px;
+    background-image: url(foto\ da\ academia.jpg);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+    position: relative;
+}
+
+.texto-banner{
+   
+    display:flex;
+    flex-direction:column;
+    align-items: flex-start;
+    justify-content: center;
+    padding-right: 50px;
+    gap: 15px;
+    
+
+    
+}
+
+.texto-banner h2{
+    font-size: 45px;
+    color: yellow;
+    margin: 0;
+    position: absolute;
+    top: -60px;
+    right: 50px;
+
+    
+}
+
+.texto-banner p{
+    font-size: 30px;
+    color: lightgreen;
+    margin: 0;
+}
+.texto-banner button{
+    width: 180px;
+    height: 50px;
+    margin: 0;
+    
+
+}
+
+
+
+
+
+header {
+    padding: 10px;
+    margin: 10px;
+    margin-left: 150px;
+    
+}
+ 
+
+.planos{
+
+    margin-top:80px;
+    
+   
+}
+
+.planos h2{
+
+    text-align: center;
+    font-size: 50px;
+    color: rgb(30, 255, 0);
+    margin-bottom: 50px;
+
+}
+
+.valor-atual{
+    font-size: 50px;
+    color: white;
+
+}
+
+.valor-antigo{
+    font-size: 20px;
+    color: red;
+
+}
+.card{
+
+     width:270px;
+    height:350px;
+    border:1px solid yellow;
+    border-radius:20px;
+    margin: 10px;
+    padding:20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+}
+
+.card h3{ 
+    text-align: center;
+    font-size: 30px;
+    margin: 0px;
+  
+}
+
+.card p{
+padding-top: auto;
+}
+
+.card button{
+       display: flex;
+       flex-direction: column;
+    margin-top: 0px;
+    
+}
+
+.card ul{
+    list-style: none;
+    
+   
+}
+
+.card li{
+    margin: 12px 0;
+    font-size: 20px;
+}
+
+.cards{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+.galeria{
+    margin: 50px;
+    font-size: 20pz;
+    color: green;
+}
+
+.fotos{
+    overflow-x: auto;
+}
+.fotos img{
+    margin: 5PX;
+    width: 350px;
+    height: 350px;
+}
+.cards-depoimento{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    
+
+
+
+}
+.depoimento h2{
+    text-align: center;
+    font-size: 50px;
+    color: rgb(30,255,0);
+    margin-bottom: 40px;
+    
+
+
+}
+.card.depoimento img{
+   width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
+
+}
+.estrelas{
+    font-size: 22px;
+    color: gold;
+    letter-spacing: 4px;
+}
+.card{
+    color: lawngreen;
+    font-style: italic;
+    
+}
+
+ .redes{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    list-style: none;
+}
+
+.redes a{
+    color: white;
+    font-size: 35px;
+    transition: 0.3s;
+}
+
+.redes a:hover{
+    color: yellow;
+}
+footer{
+    text-align: center;
+    padding: 40px;
+    background: #111;
+    color: white;
+}
+
+footer p{
+    margin: 8px 0;
+}
+
